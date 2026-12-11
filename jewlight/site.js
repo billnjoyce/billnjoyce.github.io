@@ -2,7 +2,7 @@
 'use strict';
 /* ===== config ===== */
 var PLAY='https://play.google.com/store/apps/details?id=com.joycestudios.flashlight&referrer=utm_source%3Dwebsite%26utm_medium%3Dbadge%26utm_campaign%3Dhomepage';
-var ONESTORE_PID='0001000958'; /* 원스토어 상품 ID(PID) */
+var ONESTORE_PID='0000731883'; /* 원스토어 상품 ID(PID) */
 var ONE=ONESTORE_PID?'https://m.onestore.co.kr/v2/ko-kr/app/'+ONESTORE_PID:'https://m.onestore.co.kr/v2/ko-kr/search/result?searchKeyword=JewLight';
 /* ===== copy ===== */
 var T={en:{
