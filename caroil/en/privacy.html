@@ -2,207 +2,109 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>OilPick Terms of Service</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OilPick Privacy Policy</title>
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.7; margin: 40px; color:#222;}
-  h1 { font-size: 30px; margin-bottom: 10px;}
-  h2 { margin-top: 30px; font-size: 22px;}
-  h3 { margin-top: 20px; font-size: 18px;}
+  body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif; line-height: 1.7; margin: 0 auto; padding: 24px 20px 48px; max-width: 760px; color:#222;}
+  h1 { font-size: 28px; margin-bottom: 10px;}
+  h2 { margin-top: 30px; font-size: 21px;}
   p { margin-bottom: 12px;}
-  ul { margin-left: 20px;}
+  ul { margin-left: 20px; padding-left: 4px;}
+  li { margin-bottom: 6px;}
+  a { color:#0b5cd5;}
   .box { background:#f8f8f8; padding:18px; border-radius:10px; margin-bottom:20px;}
+  .tbl { width:100%; border-collapse:collapse; font-size:15px; margin-bottom:16px;}
+  .tbl th, .tbl td { border:1px solid #ddd; padding:8px 10px; text-align:left; vertical-align:top;}
+  .tbl th { background:#f2f2f2;}
+  .tbd { background:#fff3cd; padding:0 4px; border-radius:3px;}
 </style>
 </head>
 
 <body>
 
-<h1>OilPick Terms of Service</h1>
+<p><a href="../ko/privacy.html" lang="ko">한국어</a> · <strong>English</strong> · <a href="terms.html">Terms of Service</a></p>
+
+<h1>OilPick Privacy Policy</h1>
 
 <div class="box">
-<p>
-These Terms of Service (hereinafter, the “Terms”) govern the rights, obligations, and responsibilities between Joyce Studios (hereinafter, the “Company”) and users in relation to the use of the location-based gas price comparison service “OilPick” (hereinafter, the “Service” or “App”).
-</p>
-
-<p>
-OilPick is a service designed to help users quickly and intuitively compare nearby gas station prices—including gasoline, diesel, and LPG—based on their current location, enabling more informed and cost-efficient decisions.
-</p>
-
-<p>
-The Service is intended solely as a tool for providing reference information. It does not guarantee prices, recommend specific gas stations, or ensure economic outcomes of any kind.
-</p>
-
-<p>
-By using the Service, users agree to comply with these Terms and all applicable laws and regulations.
-</p>
+<p>Joyce Studios (the “Company”) provides “OilPick” (the “App”), a location-based gas price comparison app. This policy explains what information the App processes and why. OilPick has no sign-up and does not ask for your name, phone number, or email.</p>
+<p><strong>Effective date: December 24, 2026</strong></p>
 </div>
 
-<h2>1. Definitions</h2>
+<h2>1. Information We Process and Why</h2>
+<table class="tbl">
+<tr><th>Information</th><th>Purpose</th><th>Where it goes</th></tr>
+<tr><td>Location (latitude and longitude), only while you use the App and have allowed location access</td><td>Find, sort, and map nearby gas stations</td><td>Sent to the Company server (built on Google Firebase). See Section 2.</td></tr>
+<tr><td>Selected fuel type</td><td>Look up prices by fuel type</td><td>Sent to the Company server together with location</td></tr>
+<tr><td>Settings (fuel type, sort order), favorite stations, recent-lookup cache</td><td>App features and faster loading</td><td>Stored on your device only</td></tr>
+<tr><td>Anonymous authentication ID (Firebase anonymous sign-in), push notification token</td><td>Server connection and push notifications</td><td>Google Firebase (Authentication, Cloud Messaging)</td></tr>
+<tr><td>Daily usage record (date and app name)</td><td>Counting daily active users</td><td>Google Firebase (Realtime Database). No user-identifying data is stored with it.</td></tr>
+<tr><td>Usage and device data (app events, device model, OS version, crash reports)</td><td>Service analytics and bug fixing</td><td>Google Firebase Analytics and Crashlytics</td></tr>
+<tr><td>Advertising identifier (Android advertising ID, iOS IDFA) and device and ad-interaction data</td><td>Showing ads and measuring ad performance</td><td>Google AdMob</td></tr>
+</table>
+
+<h2>2. How Location Is Handled</h2>
 <ul>
-<li>“Service” refers to the OilPick mobile application and all related features provided by the Company, including future updates and enhancements.</li>
-
-<li>“User” refers to any individual who agrees to these Terms and uses the Service.</li>
-
-<li>“Gas Station Information” refers to data such as location, name, fuel types, prices, and operational details of gas stations.</li>
-
-<li>“Fuel Price Information” refers to pricing data for gasoline, diesel, LPG, and other fuel types, which may be obtained from external data providers.</li>
-
-<li>“Content” refers to all information, data, text, images, and materials displayed or provided through the Service.</li>
+<li>To find nearby stations, the App sends your device location (latitude and longitude) and fuel type to the Company server. All communication between the App and the server uses HTTPS.</li>
+<li>The server does not store your raw coordinates. It converts them into a grid cell of about 1 km and looks up prices by that grid key. The server stores only per-grid station prices and per-grid request counts and times, which are not linked to any individual.</li>
+<li>When the server asks the public data source (Opinet) for prices, it uses the center of the grid cell, not your coordinates.</li>
+<li>The hosting platform (Google Cloud) keeps execution logs for 30 days and does not record location coordinates. These logs are not exported elsewhere.</li>
+<li>You can turn location access off at any time in device settings. Location-based lookup will then be limited.</li>
 </ul>
 
-<h2>2. Effectiveness and Modification of Terms</h2>
+<h2>3. Advertising and Analytics</h2>
 <ul>
-<li>These Terms become effective upon being posted within the Service or through other reasonable means.</li>
-
-<li>The Company reserves the right to modify these Terms in compliance with applicable laws.</li>
-
-<li>In the event of significant changes, prior notice will be provided within the Service.</li>
-
-<li>Continued use of the Service after such changes constitutes acceptance of the revised Terms.</li>
-
-<li>Users are responsible for reviewing the Terms periodically.</li>
+<li>The App shows Google AdMob ads. AdMob may process an advertising identifier and device information to serve ads and measure performance, under Google&rsquo;s policies. The Android version also shows banner ads placed directly by the Company.</li>
+<li>On iOS the App may show the system prompt asking whether to allow tracking. Declining does not affect use of the App. You can turn off ad personalization or reset your advertising ID in device settings (iOS: Settings &gt; Privacy &amp; Security &gt; Tracking; Android: Settings &gt; Google &gt; Ads).</li>
+<li>The App uses Firebase Analytics and Crashlytics to collect usage statistics and crash information. We do not try to identify you personally with this data.</li>
+<li>Google&rsquo;s handling follows the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy information</a>.</li>
 </ul>
 
-<h2>3. Purpose and Nature of the Service</h2>
+<h2>4. Sharing and Service Providers</h2>
 <ul>
-<li>The primary purpose of the Service is to provide users with quick access to nearby gas station price information.</li>
-
-<li>The Service emphasizes speed, simplicity, and usability, focusing on delivering essential information only.</li>
-
-<li>Fuel price data may be sourced from public APIs or third-party providers.</li>
-
-<li>Some information may not be real-time and may differ from actual on-site prices.</li>
-
-<li>The Company does not guarantee the accuracy, reliability, or quality of any gas station or its services.</li>
+<li>We do not sell your personal information and do not provide it to third parties except as required by law.</li>
+<li>We use Google services (Firebase, AdMob) to run the App, and the information in Section 1 is processed through them. International transfer: the database (anonymous authentication ID, push token, daily usage record, grid price data) is hosted by Google Firebase in Singapore (asia-southeast1), and the station lookup server is in Seoul (asia-northeast3). Information handled by Firebase Analytics, Crashlytics, and AdMob (advertising identifier, device and usage data, crash records) is transferred to and processed by Google LLC (United States and other countries). The transferred items are the information in Section 1, sent over the network while you use the App.</li>
+<li>Gas prices come from public data of Opinet, operated by the Korea National Oil Corporation. The Company does not pass your information to Opinet; only grid-center coordinates are used for lookups. Prices may differ from actual prices.</li>
 </ul>
 
-<h2>4. Service Features</h2>
+<h2>5. Retention and Deletion</h2>
 <ul>
-<li>Location-based gas station search</li>
-
-<li>Display of the Top 3 lowest-priced gas stations nearby</li>
-
-<li>Fuel type price comparison (gasoline, diesel, LPG)</li>
-
-<li>Map-based visualization of gas stations</li>
-
-<li>Additional features provided through updates</li>
+<li>Settings, favorites, and cache stored on your device are removed when you delete the App.</li>
+<li>Server execution logs are kept for 30 days and then deleted; location coordinates are not recorded in them.</li>
+<li>Server grid price and request-count data is not tied to individuals. It is regional information that cannot identify any individual, and is kept for as long as the service operates.</li>
+<li>The anonymous authentication ID, push token, and daily usage record may remain on the server even after you delete the App. If you ask us to delete them through the contact below, we will delete them without delay.</li>
+<li>Firebase Crashlytics crash records are kept for 90 days before removal begins (per the <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy page</a>).</li>
+<li>Google Analytics data is kept for the period set by Google&rsquo;s policies and settings (<a href="https://support.google.com/analytics/answer/7667196" rel="noopener">Google Analytics data retention</a>).</li>
+<li>Advertising data processed by Google, including AdMob, follows <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google&rsquo;s policies</a>.</li>
+<li>Information we are legally required to keep is retained for the required period.</li>
 </ul>
 
-<h2>5. Service Requirements and Environment</h2>
+<h2>6. Your Rights</h2>
 <ul>
-<li>The Service is provided on mobile devices.</li>
-
-<li>An active internet connection is required for proper functionality.</li>
-
-<li>Users should maintain updated OS and app versions.</li>
-
-<li>Service performance may vary depending on device capabilities, GPS accuracy, and network conditions.</li>
+<li>You may request access to, correction of, deletion of, or suspension of processing of your personal information. Because the App does not collect names or emails, it may be hard for us to locate your data; please include details that help (device type, approximate time of use) and we will handle the request as far as possible.</li>
+<li>You can change location, notification, and ad-tracking permissions in device settings at any time.</li>
+<li>Deleting the App removes the data stored on your device.</li>
+<li>The Company does not knowingly collect personal information from children under 14.</li>
 </ul>
 
-<h2>6. Use of Location Information</h2>
+<h2>7. Security</h2>
 <ul>
-<li>The Service uses location data to provide relevant gas station information.</li>
-
-<li>Location data may be processed on-device or via servers.</li>
-
-<li>Users may deny location permissions, but some features may be limited.</li>
-
-<li>Location accuracy depends on GPS and network conditions.</li>
+<li>We follow a data-minimization principle and designed the service so that raw location coordinates are not stored on the server.</li>
+<li>Communication between the App and the server is encrypted with HTTPS. Server access is limited to project administrators, and location coordinates are not recorded in server logs.</li>
 </ul>
 
-<h2>7. Accuracy and Limitations of Fuel Price Information</h2>
+<h2>8. Contact</h2>
 <ul>
-<li>Fuel price data is sourced from external providers.</li>
-
-<li>Delays, errors, or discrepancies may occur.</li>
-
-<li>The Company does not guarantee the accuracy or timeliness of the data.</li>
-
-<li>Users must verify actual prices at the gas station before refueling.</li>
-</ul>
-
-<h2>8. User Responsibilities</h2>
-<ul>
-<li>Users are solely responsible for their use of the Service.</li>
-
-<li>Any decisions made based on the Service are at the user's own risk.</li>
-
-<li>Users must comply with all applicable laws and these Terms.</li>
-</ul>
-
-<h2>9. Privacy</h2>
-<ul>
-<li>The Company follows a data minimization principle.</li>
-
-<li>The Service may not require personally identifiable information.</li>
-
-<li>Location data is used only for service functionality.</li>
-
-<li>Further details are provided in the Privacy Policy.</li>
-</ul>
-
-<h2>10. Service Changes and Suspension</h2>
-<ul>
-<li>The Company may modify or discontinue the Service at any time.</li>
-
-<li>Service interruptions may occur due to technical or external factors.</li>
-
-<li>The Company is not liable for damages caused by such interruptions.</li>
-</ul>
-
-<h2>11. Limitation of Liability</h2>
-<ul>
-<li>The Service is provided “as is” without warranties of any kind.</li>
-
-<li>The Company does not guarantee accuracy, reliability, or availability.</li>
-
-<li>The Company is not liable for financial loss, price discrepancies, or missed savings opportunities.</li>
-
-<li>The Company is not responsible for indirect or consequential damages.</li>
-</ul>
-
-<h2>12. Prohibited Activities</h2>
-<ul>
-<li>Interfering with normal service operations</li>
-
-<li>Using automated tools for data extraction</li>
-
-<li>Copying or redistributing service data without permission</li>
-
-<li>Attempting to hack or disrupt the system</li>
-</ul>
-
-<h2>13. Service Restrictions</h2>
-<ul>
-<li>The Company may restrict or suspend access in case of violations.</li>
-
-<li>Serious violations may result in immediate termination of access.</li>
-</ul>
-
-<h2>14. Disclaimer</h2>
-<ul>
-<li>The Company is not responsible for errors in third-party data.</li>
-
-<li>The Company does not intervene in disputes between users and third parties.</li>
-
-<li>No financial or economic outcomes are guaranteed through the Service.</li>
-</ul>
-
-<h2>15. Governing Law and Jurisdiction</h2>
-<ul>
-<li>These Terms shall be governed by the laws of the Republic of Korea.</li>
-
-<li>Any disputes shall be subject to the jurisdiction of the courts under applicable law.</li>
-</ul>
-
-<h2>16. Contact</h2>
-<ul>
+<li>Operator: Joyce Studios</li>
 <li>Email: ibillkim@gmail.com</li>
-<li>For inquiries or support, please contact us via email.</li>
+<li>Privacy officer: 김정훈 (Kim Jeonghoon), CEO, Joyce Studios (contact: the email above)</li>
 </ul>
+
+<h2>9. Changes to This Policy</h2>
+<p>If this policy changes, we will post the new version on this page with its effective date.</p>
 
 <h2>Supplementary Provision</h2>
-<p>These Terms are effective as of April 12, 2026.</p>
+<p>This policy is effective as of December 24, 2026.</p>
 
 </body>
 </html>
